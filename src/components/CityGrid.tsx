@@ -7,7 +7,7 @@ const GRADIENTS = [
   "from-emerald-200 to-emerald-400",
   "from-sky-200 to-sky-400",
   "from-rose-200 to-rose-400",
-  "from-violet-200 to-violet-400",
+  "from-stone-200 to-stone-400",
   "from-orange-200 to-orange-400",
 ];
 
