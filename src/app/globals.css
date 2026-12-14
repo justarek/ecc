@@ -6,8 +6,9 @@
   --surface: #ffffff;
   --surface-muted: #f4f1ea;
   --border: #e6e1d6;
-  --primary: #b8862e;
-  --primary-dark: #96691e;
+  --primary: #8f6720;
+  --primary-light: #e3b65a;
+  --primary-dark: #74531a;
   --primary-foreground: #ffffff;
   --accent: #1f4d43;
   --accent-foreground: #ffffff;
@@ -22,12 +23,13 @@
   --color-border: var(--border);
   --color-primary: var(--primary);
   --color-primary-dark: var(--primary-dark);
+  --color-primary-light: var(--primary-light);
   --color-primary-foreground: var(--primary-foreground);
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-muted-foreground: var(--muted-foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-plex-sans);
+  --font-mono: var(--font-plex-mono);
 }
 
 body {
@@ -35,8 +37,23 @@ body {
   color: var(--foreground);
 }
 
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+::placeholder {
+  color: var(--muted-foreground);
+  opacity: 1;
+}
+
 html[dir="rtl"] body {
-  font-family: var(--font-noto-arabic), var(--font-geist-sans), sans-serif;
+  font-family: var(--font-noto-arabic), var(--font-plex-sans), sans-serif;
 }
 
 .line-clamp-2 {

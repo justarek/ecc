@@ -195,7 +195,7 @@ async function main() {
 
     const listing = await prisma.listing.create({
       data: {
-        title: `${title} — ${city.replace(/-/g, " ")}`,
+        title: `${title} in ${cityCenter?.name ?? city}`,
         description:
           `${title} located in one of Egypt's most sought-after new cities. ` +
           `This ${isLand ? "plot" : "property"} offers ${area} m² ` +
@@ -215,7 +215,7 @@ async function main() {
         city,
         district: compound ?? undefined,
         compound: compound ?? undefined,
-        address: `Plot near main gate, ${city.replace(/-/g, " ")}`,
+        address: `Plot near main gate, ${cityCenter?.name ?? city}`,
         latitude: cityCenter ? jitterCoordinate(cityCenter.lat) : null,
         longitude: cityCenter ? jitterCoordinate(cityCenter.lng) : null,
         amenities: isLand ? [] : amenitiesFor(),

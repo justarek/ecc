@@ -5,7 +5,7 @@ import { CITIES } from "@/lib/constants";
 const GRADIENTS = [
   "from-amber-200 to-amber-400",
   "from-emerald-200 to-emerald-400",
-  "from-sky-200 to-sky-400",
+  "from-lime-200 to-lime-400",
   "from-rose-200 to-rose-400",
   "from-stone-200 to-stone-400",
   "from-orange-200 to-orange-400",

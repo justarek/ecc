@@ -56,6 +56,7 @@ export default async function ListingsPage({ searchParams }: PageProps<"/listing
             </div>
           ) : (
             <div className="mt-6">
+              <h2 className="sr-only">{tCommon("results", { count: total })}</h2>
               <ListingsViewToggle
                 mapListings={listings
                   .filter((l) => l.latitude !== null && l.longitude !== null)

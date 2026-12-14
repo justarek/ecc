@@ -5,7 +5,7 @@ import L from "leaflet";
  * those ship as separate PNG files whose relative paths break under bundlers
  * unless manually rewired. An inline divIcon avoids that entirely.
  */
-export function createPinIcon(color = "#b8862e") {
+export function createPinIcon(color = "#8f6720") {
   return L.divIcon({
     className: "",
     html: `

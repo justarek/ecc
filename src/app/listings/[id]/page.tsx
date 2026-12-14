@@ -145,7 +145,7 @@ export default async function ListingDetailPage({ params }: PageProps<"/listings
 
           <div className="mt-6">
             <h2 className="text-lg font-bold text-foreground">{t("description")}</h2>
-            <p className="mt-2 whitespace-pre-line text-sm leading-relaxed text-foreground/80">
+            <p className="mt-2 max-w-prose whitespace-pre-line text-sm leading-relaxed text-foreground/80">
               {listing.description}
             </p>
           </div>
